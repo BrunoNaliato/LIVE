@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>viva-login</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(215, 234, 255);
+        }
+
+        .container {
+            background-color: rgb(255, 255, 255);
+            padding: 60px;
+            border-radius: 40px;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 10px;
+            border: 1px solid black;
+        }
+
+        .btn-login {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+
+
+        button:hover{
+            background-color: #006cdf;
+        }
+
+        .btn-next{
+            padding: 8px 10px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            transition: background-color 0.3s ease;
+            margin-top: 500px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h2>Welcome!</h2>
+        <input type="text" id="username" placeholder="Username"> <br> <br>
+        <input type="password" id="password" placeholder="Password"> <br> <br>
+        <button class="btn-login" onclick="validateLogin()">Login</button>
+    </div>
+    <button class="btn-next" onclick="window.location.href='home1.html'">To go back</button>
+
+
+    <script>
+
+        function validateLogin(){
+
+            var username = document.getElementById('username').value
+            var password = document.getElementById('password').value
+
+            var correctUser = 'adm'
+            var correctPass = '123'
+
+            if (username === correctUser && password === correctPass){
+
+                window.location.href='home2.html'
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
